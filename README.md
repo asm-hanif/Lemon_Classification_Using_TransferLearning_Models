@@ -131,7 +131,7 @@ Evaluated on the held-out 45-image test set (15 per class). Sorted by test macro
 | DenseNet121 | 97.78 | 97.78 | 97.78 | 97.78 | 88.4 |
 | VGG16 | 77.78 | 77.86 | 88.89 | 89.12 | 98.8 |
 
-![Validation vs Test accuracy](assets/chart_val_vs_test.png)
+![Validation vs Test accuracy](assets/chart_val_vs_test.jpeg)
 
 Key observations
 - DenseNet121 had the best validation score (97.78%) and the most consistent behaviour, with identical validation and test accuracy.
